@@ -3,7 +3,7 @@ import time
 from ascii_magic import AsciiArt
 
 # Greeting
-name = input("Hey! I'm commandline buddy! What should I call you? ")
+name = input("Hey! I'm Command Line Buddy! What should I call you? ")
 time.sleep(2)
 print(f"Hey there, {name}!")
 time.sleep(2)
@@ -29,7 +29,7 @@ while True:
         elif emoti == "epic_face":
             print("ZOMG :DDD")
             time.sleep(1)
-            epic_verity = AsciiArt.from_image("Epicface.webp")
+            epic_verity = AsciiArt.from_image("/medias/Epicface.webp")
             epic_verity.to_terminal(columns=80)
 
     # greet command
@@ -43,7 +43,7 @@ while True:
         time.sleep(2)
         print("Alright fine bro")
         time.sleep(1)
-        reimu = AsciiArt.from_image("reimu.png")
+        reimu = AsciiArt.from_image("/medias/reimu.png")
         reimu.to_terminal(columns=80)
     else: 
-        print("Yeah I didn't understand that.")
+        print("Yeah I didn't understand that. Try typing !help.")
